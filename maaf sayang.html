@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maaf ya sayang 🤍</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fce4ec, #f3e5f5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+    h1 {
+      color: #e91e63;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .heart {
+      font-size: 50px;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    button {
+      background: #e91e63;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-bottom: 15px;
+    }
+    button:hover {
+      background: #d81b60;
+    }
+    .hidden {
+      display: none;
+      margin-top: 20px;
+      color: #333;
+      font-weight: 500;
+    }
+      .photo img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      object-fit: cover;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    .btn-yes {
+      background: #4caf50;
+    }
+    .btn-no {
+      background: #f44336;
+    }
+    .response {
+      margin-top: 20px;
+      font-weight: 500;
+    }
+      .btn-icon {
+      width: 40px;
+      height: 40px;
+      display: block;
+      margin: 0 auto 6px;
+    }
+      @media (max-width: 480px) {
+      .card {
+        padding: 20px;
+        margin: 10px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      p {
+        font-size: 15px;
+      }
+      .buttons {
+        flex-direction: column;
+      }
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- FOTO -->
+    <div class="photo">
+      <img src="a.jpeg" alt="Foto kita" />
+    </div>
+    <div class="heart">❤️</div>
+    <h1>Buat Nanay</h1>
+    <p>
+      Aku ngerti kok yang tak lakuin salah, aku 
+      ngerti kamu marah apalagi kamu lagi moody.
+      Maaf karena aku, malah memperparah moodmu 
+      yang lagi gak stabil itu. Yang pertama aku 
+      minta maaf banget buat kesalahanku itu. yang 
+      kedua aku minta maaf banget buat gak langsung 
+      minta maaf waktu telpon. Aku buat web ini 
+      karena aku bingung harus ngapain dan tiba-tiba 
+      kepikiran buat web ini. Aku ngerti kamu pasti 
+      gasuka kalo minta maaf lewat chat dan web ini 
+      sama saja kayak minta maaf lewat chat karena 
+      lewat ketikan, tetapi aku
+      tetep coba melakukan apapun biar dapet 
+      maafmu. Semoga marahmu cepat mereda, dan
+      semoga kamu cepet maafin aku, aamiin. 
+      I LOVE YOU SAYANGGG!!!!
+    </p>
+    <button onclick="showMessage()">Pencet Aku Plisss</button>
+    <div id="message" class="hidden">
+      Aku janji bakal belajar menjadi lebih baik 
+      lagi buat kamu,
+      lebih peka, dan lebih jaga perasaanmu ben 
+      kamu ga muak sama Aku.
+      Maaf ya hehe 🤍
+      <div class="buttons">
+        <button class="btn-yes" onclick="maafin()">
+          <img src="b.jpeg" alt="maafin" class="btn-icon" />
+          dimaapin 💕
+        </button>
+        <button class="btn-no" onclick="belum()">
+          <img src="c.jpeg" alt="belum" class="btn-icon" />
+          gmw 😤
+        </button>
+      </div>
+      <div id="response" class="response"></div>
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('message').classList.remove('hidden');
+    }
+    function maafin() {
+      document.getElementById('response').innerHTML = "Makasih ya cinta, aku janji bakal berusaha ga buat kamu marah lagi";
+    }
+    function belum() {
+      document.getElementById('response').innerHTML = "yahhh, but its okay mungkin kamu lagi butuh waktu buat maafin aku";
+    }
+  </script>
+</body>
+</html>
